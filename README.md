@@ -28,7 +28,7 @@ Synthetic practice data with five tables:
 ## Files
 - `RIDE_SHARING_DATA.xlsx`: source data
 - `cab_ridingExcel_Analysis.xlsx`: Excel analysis
-- `cab_riding_project`: MySQL project file
+- `cab_riding_project.sql`: SQL queries
 - `SQL_outputs.xlsx`: SQL query results
 - `cab_sharing_01` to `05`: dashboard screenshots
 
